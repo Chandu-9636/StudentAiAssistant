@@ -1,0 +1,11 @@
+langchain
+langchain_community
+bs4
+langchain_text_splitters
+ipykernel
+faiss-cpu
+streamlit
+langchain_classic
+langchain_groq
+python-dotenv
+langchain_google_genai
